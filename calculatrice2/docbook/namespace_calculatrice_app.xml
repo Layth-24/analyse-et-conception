@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_namespace_calculatrice_app" xml:lang="en-US">
+<title>CalculatriceApp Namespace Reference</title>
+<indexterm><primary>CalculatriceApp</primary></indexterm>
+<simplesect>
+    <title>Classes    </title>
+        <itemizedlist>
+            <listitem><para>class <link linkend="_class_calculatrice_app_1_1_calculatrice">Calculatrice</link></para>
+
+<para>Représente une calculatrice avec des opérations de base. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+</section>

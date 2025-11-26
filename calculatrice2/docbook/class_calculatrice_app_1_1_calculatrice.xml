@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<section xmlns="http://docbook.org/ns/docbook" version="5.0" xmlns:xlink="http://www.w3.org/1999/xlink" xml:id="_class_calculatrice_app_1_1_calculatrice" xml:lang="en-US">
+<title>CalculatriceApp.Calculatrice Class Reference</title>
+<indexterm><primary>CalculatriceApp.Calculatrice</primary></indexterm>
+<para>
+
+<para>Représente une calculatrice avec des opérations de base. </para>
+ 
+</para>
+<simplesect>
+    <title>Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para>int <link linkend="_class_calculatrice_app_1_1_calculatrice_1a32fafe79581d1449c925ce87e76f097d">Addition</link> (int a, int b)</para>
+
+<para>Additionne deux entiers. </para>
+</listitem>
+            <listitem><para>int <link linkend="_class_calculatrice_app_1_1_calculatrice_1acf69321cd1ed37d6e7854138f69da1c9">Multiplication</link> (int a, int b)</para>
+
+<para>Multiplie deux entiers. </para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<simplesect>
+    <title>Static Public Member Functions    </title>
+        <itemizedlist>
+            <listitem><para><anchor xml:id="_class_calculatrice_app_1_1_calculatrice_1a293840169eeab83da1b848e6834233a9"/>static void <emphasis role="strong">Main</emphasis> ()</para>
+</listitem>
+        </itemizedlist>
+</simplesect>
+<section>
+<title>Detailed Description</title>
+
+<para>Représente une calculatrice avec des opérations de base. </para>
+</section>
+<section>
+<title>Member Function Documentation</title>
+<anchor xml:id="_class_calculatrice_app_1_1_calculatrice_1a32fafe79581d1449c925ce87e76f097d"/><section>
+    <title>Addition()</title>
+<indexterm><primary>Addition</primary><secondary>CalculatriceApp.Calculatrice</secondary></indexterm>
+<indexterm><primary>CalculatriceApp.Calculatrice</primary><secondary>Addition</secondary></indexterm>
+<para><computeroutput>int CalculatriceApp.Calculatrice.Addition (int a, int b)</computeroutput></para><para>
+
+<para>Additionne deux entiers. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>a</entry><entry>
+<para>Premier entier </para>
+</entry>
+                            </row>
+                            <row>
+<entry>b</entry><entry>
+<para>Deuxième entier </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>La somme de a et b </para>
+</formalpara>
+</para>
+</section>
+<anchor xml:id="_class_calculatrice_app_1_1_calculatrice_1acf69321cd1ed37d6e7854138f69da1c9"/><section>
+    <title>Multiplication()</title>
+<indexterm><primary>Multiplication</primary><secondary>CalculatriceApp.Calculatrice</secondary></indexterm>
+<indexterm><primary>CalculatriceApp.Calculatrice</primary><secondary>Multiplication</secondary></indexterm>
+<para><computeroutput>int CalculatriceApp.Calculatrice.Multiplication (int a, int b)</computeroutput></para><para>
+
+<para>Multiplie deux entiers. </para>
+</para>
+
+<para>
+                <formalpara>
+                    <title>
+Parameters</title>
+                    <para>
+                    <table frame="all">
+                        <tgroup cols="2" align="left" colsep="1" rowsep="1">
+                        <colspec colwidth="1*"/>
+                        <colspec colwidth="4*"/>
+                        <tbody>
+                            <row>
+<entry>a</entry><entry>
+<para>Premier entier </para>
+</entry>
+                            </row>
+                            <row>
+<entry>b</entry><entry>
+<para>Deuxième entier </para>
+</entry>
+                            </row>
+                        </tbody>
+                        </tgroup>
+                    </table>
+                    </para>
+                </formalpara>
+                <formalpara><title>Returns</title>
+
+<para>Le produit de a et b </para>
+</formalpara>
+</para>
+</section>
+<para>
+The documentation for this class was generated from the following file:</para>
+C:/Users/Sadeq Amine/OneDrive/Cours Anakyse et conception/calculatrice2/calculatrice2/calculatrice/calculatrice/Program.cs</section>
+</section>
